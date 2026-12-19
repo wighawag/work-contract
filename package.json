@@ -1,6 +1,6 @@
 {
 	"name": "work-contract",
-	"version": "0.0.0",
+	"version": "0.1.0",
 	"description": "The work/ contract: a file-based protocol for specs, tasks and builds in a git repo, and the agent skills that follow it. No runner required.",
 	"license": "AGPL-3.0-only",
 	"type": "module",
